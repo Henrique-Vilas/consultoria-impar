@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consultoria Ímpar: Engenharia e Segurança do Trabalho | Santo André/SP</title>
+<meta name="description" content="Consultoria em engenharia e segurança do trabalho em Santo André/SP. Laudos técnicos, inspeções de máquinas (NR-12), PGR, PCMSO e treinamentos em NRs. Mais de 10 anos de experiência. Solicite seu orçamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Karma:wght@400;500;600;700&family=Hind:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#272559; --navy-900:#131423; --navy-700:#272559; --navy-050:#F1F1F4;
+  --orange:#F2891D; --orange-600:#D9770C;
+  --ink:#333333; --muted:#727982; --line:#D5D5D5; --bg:#FFFFFF; --white:#ffffff; --wa:#25D366;
+  --radius:14px; --shadow:0 18px 40px -18px rgba(14,42,71,.28); --shadow-sm:0 8px 20px -12px rgba(14,42,71,.25);
+  --maxw:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:auto}
+body{font-family:'Roboto',system-ui,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Karma',sans-serif;line-height:1.15;color:var(--navy);letter-spacing:-.01em}
+h1,h2{font-family:'Prata',Georgia,'Times New Roman',serif;font-weight:500;letter-spacing:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Karma';font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-family:'Roboto';font-weight:600;font-size:.95rem;padding:.85rem 1.5rem;border-radius:10px;cursor:pointer;transition:.2s;border:2px solid transparent}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-600);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(.94);transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-900);transform:translateY(-2px)}
+.svg-ico{width:1.15em;height:1.15em;flex:none}
+
+/* ===== TOP BAR ===== */
+.topbar{background:var(--navy-900);color:#cfe0f0;font-size:.86rem}
+.topbar .container{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.55rem;padding-bottom:.55rem}
+.topbar .tb-info{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.topbar .tb-info span{display:inline-flex;align-items:center;gap:.4rem}
+.topbar a.tb-ead{display:inline-flex;align-items:center;gap:.4rem;background:var(--orange);color:#fff;padding:.3rem .8rem;border-radius:6px;font-weight:600;font-family:'Karma'}
+
+/* ===== HEADER ===== */
+header.site{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 14px rgba(14,42,71,.07)}
+header.site .container{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;height:74px}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:'Karma';font-weight:800;font-size:1.35rem;color:var(--navy)}
+.logo .mark{width:42px;height:42px;flex:none}
+.logo b{color:var(--orange)}
+.logo-img{height:50px;width:auto;display:block}
+nav.main{display:flex;align-items:center;gap:1.7rem}
+nav.main a{font-family:'Hind';font-weight:500;font-size:.95rem;color:var(--navy);position:relative;padding:.3rem 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--orange);transition:.25s}
+nav.main a:hover::after{width:100%}
+.header-cta{display:flex;align-items:center;gap:.7rem}
+.menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:.4rem}
+.menu-toggle svg{width:28px;height:28px;color:var(--navy)}
+
+/* ===== HERO ===== */
+.hero{position:relative;color:#fff;overflow:hidden;background:
+  radial-gradient(1200px 500px at 78% -10%, rgba(242,137,29,.20), transparent 60%),
+  linear-gradient(160deg,#272559 0%, #131423 55%, #131423 100%)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .container{position:relative;padding-top:5.5rem;padding-bottom:5.5rem}
+.hero-copy{max-width:820px;margin:0 auto;text-align:center}
+.hero h1{color:#fff;font-size:3rem;font-weight:700;margin:1rem 0 1.1rem}
+.hero h1 .hl{color:var(--orange)}
+.hero p.lead{font-size:1.12rem;color:#cdd9e6;max-width:34rem}
+.hero .cta-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.9rem;justify-content:center}
+.hero p.lead{margin-left:auto;margin-right:auto}
+.hero .badges{display:flex;gap:2.6rem;flex-wrap:wrap;margin-top:2.6rem;padding-top:1.8rem;border-top:1px solid rgba(255,255,255,.14);justify-content:center}
+.hero .badge{display:flex;flex-direction:column}
+.hero .badge b{font-family:'Karma';font-weight:700;font-size:1.7rem;color:#fff;line-height:1}
+.hero .badge span{font-size:.82rem;color:#9fb2c6;margin-top:.25rem}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:1.7rem;backdrop-filter:blur(4px)}
+.hero-card h3{color:#fff;font-size:1.15rem;margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+.hero-card ul{list-style:none;display:flex;flex-direction:column;gap:.85rem}
+.hero-card li{display:flex;gap:.7rem;align-items:flex-start;color:#dbe6f1;font-size:.96rem}
+.hero-card li svg{color:var(--orange);margin-top:.15rem}
+.hero-card .mini-cta{margin-top:1.3rem}
+
+/* ===== STRIP ===== */
+.strip{background:var(--orange)}
+.strip .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.1rem 24px}
+.strip .item{display:flex;align-items:center;gap:.7rem;color:#fff;font-family:'Karma';font-weight:600;font-size:.98rem}
+.strip .item svg{width:22px;height:22px}
+
+/* ===== SECTION ===== */
+section{padding:5.2rem 0}
+.sec-head{text-align:center;max-width:44rem;margin:0 auto 3rem}
+.sec-head h2{font-size:2.2rem;font-weight:700;margin:.7rem 0 .8rem}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+/* services */
+#servicos{background:#f4f4f4}
+.prova{background:#f4f4f4}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.7rem;transition:.25s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card:hover::before{transform:scaleX(1)}
+.card .ico{width:58px;height:58px;border-radius:12px;background:var(--navy-050);display:flex;align-items:center;justify-content:center;color:var(--navy);margin-bottom:1.1rem}
+.card .ico svg{width:30px;height:30px}
+.card h3{font-size:1.24rem;margin-bottom:.6rem}
+.card p{color:var(--muted);font-size:.96rem;margin-bottom:1rem}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;margin-bottom:1.2rem}
+.card li{display:flex;gap:.55rem;align-items:center;font-size:.92rem;color:var(--ink)}
+.card li svg{color:var(--orange);width:16px;height:16px;flex:none}
+.card ul.detailed li{align-items:flex-start}
+.card ul.detailed li svg{margin-top:4px}
+.card ul.detailed strong{color:var(--navy);font-weight:600}
+.card .lnk{font-family:'Karma';font-weight:600;color:var(--orange);font-size:.92rem;display:inline-flex;gap:.35rem;align-items:center}
+
+/* diferenciais */
+.why{background:var(--bg)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.why-item{background:#fff;border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line)}
+.why-item .ico{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--navy),var(--navy-700));display:flex;align-items:center;justify-content:center;color:#fff;margin-bottom:.9rem}
+.why-item .ico svg{width:24px;height:24px}
+.why-item h4{font-size:1.05rem;margin-bottom:.4rem}
+.why-item p{color:var(--muted);font-size:.9rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:center}
+.about-visual{border-radius:20px;overflow:hidden;position:relative;min-height:380px;box-shadow:var(--shadow)}
+.about-visual img,.about-visual svg{display:block;width:100%;height:100%;object-fit:cover}
+.about-visual .img-note{position:absolute;left:14px;bottom:14px;background:rgba(10,20,30,.55);color:#fff;font-size:.72rem;padding:5px 10px;border-radius:6px;backdrop-filter:blur(3px)}
+.about-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
+.about-text .eyebrow{color:var(--orange)}
+.about-text h2{font-size:2.1rem;margin:.6rem 0 1rem}
+.about-text p{color:var(--muted);margin-bottom:1rem}
+.about-text .facts{display:flex;gap:2rem;margin-top:1.4rem;flex-wrap:wrap}
+.about-text .facts b{font-family:'Karma';font-size:1.9rem;color:var(--navy);display:block;line-height:1}
+.about-text .facts span{font-size:.85rem;color:var(--muted)}
+
+/* NR band */
+.nr{background:var(--navy);color:#fff}
+.nr .sec-head h2{color:#fff}.nr .sec-head p{color:#a9bccf}
+.nr .chips{display:grid;grid-template-columns:repeat(6,1fr);gap:.75rem;max-width:66rem;margin:0 auto 2.2rem}
+.nr .chip{display:flex;align-items:center;justify-content:center;gap:.4rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem .4rem;font-family:'Karma';font-weight:600;font-size:.95rem;color:#eef4fa;transition:.2s}
+.nr .chip::before{content:"✓";color:var(--orange);font-weight:700;font-size:.82rem;transition:.2s}
+.nr .chip:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:translateY(-3px);box-shadow:0 12px 22px -12px rgba(242,137,29,.7)}
+.nr .chip:hover::before{color:#fff}
+@media(max-width:960px){.nr .chips{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.nr .chips{grid-template-columns:repeat(3,1fr)}}
+.nr .nr-cta{text-align:center}
+
+/* testimonials */
+.tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.tst{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
+.tst .stars{color:var(--orange);margin-bottom:.7rem;letter-spacing:2px}
+.tst p{font-size:.96rem;color:var(--ink);margin-bottom:1.1rem}
+.tst .who{display:flex;align-items:center;gap:.7rem}
+.tst .av{width:42px;height:42px;border-radius:50%;background:var(--navy-050);color:var(--navy);display:flex;align-items:center;justify-content:center;font-family:'Karma';font-weight:700}
+.tst .who b{font-size:.92rem;color:var(--navy);display:block}
+.tst .who span{font-size:.8rem;color:var(--muted)}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,var(--orange),var(--orange-600));color:#fff}
+.cta-band .container{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.cta-band h2{color:#fff;font-size:1.9rem;max-width:32rem}
+.cta-band p{color:#fff3e6;margin-top:.4rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.contact-info .ci{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.4rem}
+.contact-info .ci .ico{width:46px;height:46px;border-radius:10px;background:var(--navy-050);color:var(--navy);display:flex;align-items:center;justify-content:center;flex:none}
+.contact-info .ci h4{font-size:1rem;margin-bottom:.15rem}
+.contact-info .ci p{color:var(--muted);font-size:.94rem}
+form.lead-form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.9rem;box-shadow:var(--shadow-sm)}
+form.lead-form label{font-family:'Karma';font-weight:500;font-size:.85rem;color:var(--navy);display:block;margin-bottom:.3rem}
+form.lead-form .field{margin-bottom:1.1rem}
+form.lead-form input,form.lead-form textarea{width:100%;padding:.8rem .9rem;border:1.5px solid var(--line);border-radius:9px;font-family:inherit;font-size:.95rem;transition:.2s}
+form.lead-form input:focus,form.lead-form textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,137,29,.14)}
+form.lead-form .btn{width:100%;justify-content:center}
+.map-embed{margin-top:1.4rem;border-radius:12px;overflow:hidden;border:1px solid var(--line);height:180px;background:
+  repeating-linear-gradient(45deg,#F1F1F4,#F1F1F4 12px,#e6edf4 12px,#e6edf4 24px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem}
+
+/* footer */
+footer.site{background:var(--navy-900);color:#b9c8d8;padding:3.4rem 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:1rem}
+footer.site a{color:#b9c8d8;font-size:.92rem}
+footer.site a:hover{color:var(--orange)}
+footer.site ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+footer.site .fdesc{font-size:.9rem;margin:1rem 0 1.2rem;color:#8ea2b6}
+.socials{display:flex;gap:.6rem}
+.socials a{width:38px;height:38px;border-radius:9px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:#fff}
+.socials a:hover{background:var(--orange)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.6rem;padding:1.3rem 0;text-align:center;font-size:.84rem;color:#8ea2b6}
+.flogo{display:flex;align-items:center;gap:.6rem;font-family:'Karma';font-weight:800;font-size:1.3rem;color:#fff}
+.flogo b{color:var(--orange)}
+
+/* floating whatsapp */
+.wa-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px -8px rgba(37,211,102,.6);z-index:60;animation:pulse 2.4s infinite}
+.wa-float svg{width:32px;height:32px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* stats band (números) */
+.stats-band{position:relative;overflow:hidden;color:#fff;padding:4.8rem 0;background:linear-gradient(120deg,#131423 0%,#272559 100%)}
+.stats-band .sb-bg{position:absolute;inset:0;opacity:.55}
+.stats-band .sb-bg svg{width:100%;height:100%;display:block}
+.stats-band .container{position:relative;z-index:1}
+.stats-band .sb-head{text-align:center;max-width:46rem;margin:0 auto 2.8rem}
+.stats-band .sb-head h2{color:#fff;font-size:2rem;margin:.6rem 0 0}
+.stats-band .sb-head .eyebrow{color:var(--orange)}
+.sb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;max-width:62rem;margin:0 auto}
+.sb-item{text-align:center;position:relative;padding:.4rem 0}
+.sb-item::after{content:"";position:absolute;right:0;top:14%;height:72%;width:1px;background:rgba(255,255,255,.15)}
+.sb-item:last-child::after{display:none}
+.sb-item b{font-family:'Prata',Georgia,serif;font-weight:400;font-size:3.1rem;color:#fff;line-height:1;display:block}
+.sb-item span{display:block;margin-top:.6rem;color:#c3ccdd;font-size:.92rem}
+.stats-band .img-note{position:absolute;right:16px;bottom:12px;z-index:1;background:rgba(10,20,30,.5);color:#fff;font-size:.72rem;padding:5px 10px;border-radius:6px}
+@media(max-width:640px){.sb-grid{grid-template-columns:repeat(2,1fr);gap:1.8rem 1rem}.sb-item:nth-child(2)::after{display:none}}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:960px){
+  nav.main.header-cta .btn{display:none}
+  .menu-toggle{display:block}
+  nav.main.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:#fff;padding:1.2rem 24px;gap:1rem;box-shadow:0 12px 24px rgba(14,42,71,.12)}
+  .hero .container{grid-template-columns:1fr;gap:2.2rem;padding-top:3.4rem;padding-bottom:3.4rem}
+  .hero h1{font-size:2.3rem}
+  .cards.tst-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .about-grid.contact-grid{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .topbar .tb-info span.hide-sm{display:none}
+}
+@media(max-width:560px){
+  .container{padding:0 18px}
+  .hero h1{font-size:1.95rem}
+  .sec-head h2{font-size:1.7rem}
+  section{padding:3.6rem 0}
+  .why-grid.footer-grid{grid-template-columns:1fr}
+  .strip .container{justify-content:flex-start;gap:.9rem 1.6rem}
+  .topbar .container{flex-direction:column;align-items:flex-start;gap:.4rem}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="tb-info">
+      <span><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Santo André - SP</span>
+      <span class="hide-sm"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> comercial@engenhariaimpar.com.br</span>
+      <span class="hide-sm"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.5-1.1a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.6 2z"/></svg> (11) 4451-5150</span>
+    </div>
+    <a class="tb-ead" href="#"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg> Cursos EAD</a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site">
+  <div class="container">
+    <a href="#top" class="logo">
+      <img class="logo-img" src="data:image/png;base64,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" alt="Consultoria Ímpar - Engenharia e Segurança do Trabalho">
+    </a>
+    <nav class="main" id="nav">
+      <a href="#top">Home</a>
+      <a href="#empresa">A Empresa</a>
+      <a href="#servicos">Serviços</a>
+      <a href="treinamentos.html">Treinamentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header-cta">
+      <a href="#contato" class="btn btn-primary"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg> Solicitar Orçamento</a>
+      <button class="menu-toggle" id="mtoggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow">Engenharia &amp; Segurança do Trabalho</span>
+      <h1>Proteja sua operação e fique <span class="hl">100% em conformidade</span> com as Normas Regulamentadoras</h1>
+      <p class="lead">Laudos técnicos, inspeções de máquinas e treinamentos em NRs conduzidos por engenheiros com mais de 10 anos de experiência. Soluções práticas que reduzem riscos, evitam multas e mantêm sua empresa regularizada.</p>
+      <div class="cta-row">
+        <a href="#contato" class="btn btn-primary">Solicitar orçamento gratuito</a>
+        <a href="#" class="btn btn-wa"><svg class="svg-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.6.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.6-.8-2.6-1.4-3.7-3.2-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.2-.6-1.5-.9-2-.2-.5-.4-.4-.6-.5H8c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 5 4.3 1.8.8 2.5.9 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1112 20z"/></svg> Chamar no WhatsApp</a>
+      </div>
+      <div class="badges">
+        <div class="badge"><b>+10</b><span>anos de experiência</span></div>
+        <div class="badge"><b>+30</b><span>NRs atendidas</span></div>
+        <div class="badge"><b>100%</b><span>foco em conformidade</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="container">
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Engenheiros registrados</div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg> Atendimento ágil</div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Prazos cumpridos</div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3L22 9l-5 4.9 1.2 7.1L12 17.8 5.8 21 7 13.9 2 9l7.1-.7z"/></svg> Grande São Paulo e ABC</div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section id="empresa">
+  <div class="container about-grid">
+    <div class="about-visual">
+      <svg viewBox="0 0 560 440" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de engenharia e segurança do trabalho">
+        <defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#272559"/><stop offset="1" stop-color="#131423"/></linearGradient></defs>
+        <rect width="560" height="440" fill="url(#abg)"/>
+        <g stroke="rgba(255,255,255,.06)" stroke-width="1">
+          <path d="M40 0V440M80 0V440M120 0V440M160 0V440M200 0V440M240 0V440M280 0V440M320 0V440M360 0V440M400 0V440M440 0V440M480 0V440M520 0V440"/>
+          <path d="M0 40H560M0 80H560M0 120H560M0 160H560M0 200H560M0 240H560M0 280H560M0 320H560M0 360H560M0 400H560"/>
+        </g>
+        <circle cx="450" cy="90" r="130" fill="rgba(242,137,29,.16)"/>
+        <!-- checklist card -->
+        <g transform="translate(322,66)">
+          <rect x="0" y="0" width="176" height="196" rx="16" fill="#ffffff"/>
+          <rect x="58" y="-14" width="60" height="28" rx="8" fill="#3B3A73"/>
+          <rect x="72" y="-8" width="32" height="16" rx="5" fill="#fff"/>
+          <g>
+            <circle cx="30" cy="46" r="12" fill="#25D366"/><path d="M24 46l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="52" y="40" width="104" height="12" rx="6" fill="#E4E9EF"/>
+            <circle cx="30" cy="92" r="12" fill="#25D366"/><path d="M24 92l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="52" y="86" width="88" height="12" rx="6" fill="#E4E9EF"/>
+            <circle cx="30" cy="138" r="12" fill="#25D366"/><path d="M24 138l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="52" y="132" width="98" height="12" rx="6" fill="#E4E9EF"/>
+          </g>
+        </g>
+        <!-- safety helmet -->
+        <g transform="translate(60,150)">
+          <ellipse cx="180" cy="182" rx="158" ry="30" fill="#D9770C"/>
+          <path d="M58 182 a122 116 0 0 1 244 0 Z" fill="#F2891D"/>
+          <path d="M180 66 v116" stroke="#D9770C" stroke-width="9" stroke-linecap="round"/>
+          <path d="M120 78 a118 112 0 0 0 -34 104" stroke="#D9770C" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <path d="M240 78 a118 112 0 0 1 34 104" stroke="#D9770C" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <rect x="152" y="60" width="56" height="24" rx="10" fill="#F7A64B"/>
+          <path d="M96 150 a90 84 0 0 1 46 -74" stroke="#F7A64B" stroke-width="9" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="about-text">
+      <span class="eyebrow">Consultoria Ímpar</span>
+      <h2>Engenharia que cuida de gente e de resultado</h2>
+      <p>Facilitamos para clientes e parceiros soluções que atendem às Normas Regulamentadoras e, ao mesmo tempo, melhoram o desempenho no ambiente de trabalho, por meio de inspeções, laudos e treinamentos específicos.</p>
+      <p>Nosso compromisso é traduzir norma técnica em segurança concreta para as pessoas e em conformidade para o seu negócio.</p>
+      <div class="facts">
+        <div><b>+10</b><span>anos de mercado</span></div>
+        <div><b>3</b><span>áreas de atuação</span></div>
+        <div><b>ABC</b><span>Santo André e região</span></div>
+      </div>
+      <div class="about-cta">
+        <a href="#contato" class="btn btn-primary">Solicitar orçamento gratuito</a>
+        <a href="#" class="btn btn-wa"><svg class="svg-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1112 20z"/><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.6.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.6-.8-2.6-1.4-3.7-3.2-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.2-.6-1.5-.9-2-.2-.5-.4-.4-.6-.5H8c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 5 4.3 1.8.8 2.5.9 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg> Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">O que fazemos</span>
+      <h2>Soluções completas em engenharia e segurança do trabalho</h2>
+      <p>Do laudo à sala de treinamento, cuidamos de toda a conformidade da sua empresa com quem entende de norma na prática.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
+        <h3>Assistência Técnica em Perícias Trabalhistas</h3>
+        <p>Atuamos como seu assistente técnico em ações trabalhistas, com estratégia e fundamentação de engenharia para defender a sua empresa.</p>
+        <ul class="detailed">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> <span><strong>Nomeação e Quesitos:</strong> elaboração estratégica e acompanhamento.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> <span><strong>Reunião Prévia:</strong> alinhamento de conduta com o seu cliente.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> <span><strong>Acompanhamento e Parecer:</strong> acompanhamento da diligência e elaboração do parecer técnico.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> <span><strong>Impugnações:</strong> conforme a necessidade, impugnação técnica e robusta do laudo pericial.</span></li>
+        </ul>
+        <a href="#contato" class="lnk">Saiba mais <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20"/><path d="M6 20V8l6-4 6 4v12"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>Consultoria em Engenharia</h3>
+        <p>Diagnóstico, adequação e acompanhamento técnico para deixar sua operação segura e regularizada.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Adequação de máquinas (NR-12)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> PGR &amp; PCMSO (NR-01)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Gestão de riscos ocupacionais</li>
+        </ul>
+        <a href="#contato" class="lnk">Saiba mais <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h4"/></svg></div>
+        <h3>Laudos e Inspeções</h3>
+        <p>Documentação técnica com validade legal, elaborada por profissionais habilitados e assinada com ART.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Insalubridade e periculosidade</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> LTCAT e laudos ergonômicos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Inspeções de máquinas e equipamentos</li>
+        </ul>
+        <a href="#contato" class="lnk">Saiba mais <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg></div>
+        <h3>Treinamentos em NRs</h3>
+        <p>Capacitação presencial ou EAD para manter sua equipe qualificada e sua empresa dentro da lei.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> NR-10, NR-12, NR-33, NR-35 e mais</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Turmas in company</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Certificado reconhecido</li>
+        </ul>
+        <a href="treinamentos.html" class="lnk">Ver treinamentos <svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERÍCIAS ETAPAS -->
+<section id="pericias">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Assistência Técnica em Perícias Trabalhistas</span>
+      <h2>Como conduzimos a sua perícia trabalhista</h2>
+      <p>Atuação estratégica do início ao fim, para defender a sua empresa com fundamentação técnica sólida.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 13-7.5 7.5c-.83.83-2.17.83-3 0a2.12 2.12 0 0 1 0-3L11 10"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/></svg></div>
+        <h3>Nomeação e Quesitos</h3>
+        <p>Elaboração estratégica e acompanhamento.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Reunião Prévia</h3>
+        <p>Alinhamento de conduta com o seu cliente.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h3>Acompanhamento e Parecer</h3>
+        <p>Acompanhamento da diligência e elaboração do parecer técnico.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Impugnações</h3>
+        <p>Conforme a necessidade, impugnação técnica e robusta do laudo pericial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS / STATS -->
+<section class="stats-band">
+  <div class="sb-bg">
+    <svg viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g stroke="rgba(255,255,255,.07)" stroke-width="1">
+        <path d="M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360M420 0V360M480 0V360M540 0V360M600 0V360M660 0V360M720 0V360M780 0V360M840 0V360M900 0V360M960 0V360M1020 0V360M1080 0V360M1140 0V360"/>
+        <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
+      </g>
+      <circle cx="180" cy="70" r="150" fill="rgba(242,137,29,.10)"/>
+      <circle cx="1040" cy="300" r="180" fill="rgba(242,137,29,.08)"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="sb-head">
+      <span class="eyebrow">Os números da Ímpar</span>
+      <h2>Resultados que sustentam a confiança</h2>
+    </div>
+    <div class="sb-grid">
+      <div class="sb-item"><b class="count" data-to="10" data-prefix="+">+10</b><span>Anos no mercado</span></div>
+      <div class="sb-item"><b class="count" data-to="30" data-prefix="+">+30</b><span>NRs atendidas</span></div>
+      <div class="sb-item"><b class="count" data-to="3">3</b><span>Frentes de atuação</span></div>
+      <div class="sb-item"><b class="count" data-to="100" data-suffix="%">100%</b><span>Compromisso com a conformidade</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="why">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Por que a Ímpar</span>
+      <h2>Uma experiência ÍMPAR em cada entrega</h2>
+      <p>Mais que cumprir norma, entregamos tranquilidade para você focar no seu negócio.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/></svg></div><h4>Segurança jurídica</h4><p>Documentos com respaldo técnico e legal que protegem sua empresa em fiscalizações.</p></div>
+      <div class="why-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7h-9M14 17H5M17 3l3 4-3 4M7 21l-3-4 3-4"/></svg></div><h4>Soluções sob medida</h4><p>Cada projeto é personalizado para a realidade e o setor da sua operação.</p></div>
+      <div class="why-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h4>Agilidade real</h4><p>Prazos claros e cumpridos, sem burocracia que trava sua rotina.</p></div>
+      <div class="why-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8"/></svg></div><h4>Time especializado</h4><p>Profissionais com +10 anos de experiência em engenharia e segurança do trabalho.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="prova">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Prova social</span>
+      <h2>Empresas que confiam na Ímpar</h2>
+      <p>Espaço reservado para depoimentos reais de clientes, recomendado incluir na implementação.</p>
+    </div>
+    <div class="tst-grid">
+      <div class="tst"><div class="stars">★★★★★</div><p>"Resolveram a adequação das nossas máquinas com agilidade e nos deixaram tranquilos para a fiscalização."</p><div class="who"><div class="av">RM</div><div><b>Cliente exemplo</b><span>Indústria metalúrgica</span></div></div></div>
+      <div class="tst"><div class="stars">★★★★★</div><p>"Treinamento excelente e muito prático. A equipe saiu preparada de verdade."</p><div class="who"><div class="av">AC</div><div><b>Cliente exemplo</b><span>Construção civil</span></div></div></div>
+      <div class="tst"><div class="stars">★★★★★</div><p>"Laudos entregues no prazo e com todo o respaldo técnico que precisávamos. Recomendo."</p><div class="who"><div class="av">JS</div><div><b>Cliente exemplo</b><span>Logística</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <div><h2>Sua empresa está 100% em dia com as NRs?</h2><p>Fale com um especialista e receba um diagnóstico sem compromisso.</p></div>
+    <a href="#contato" class="btn btn-navy">Quero meu diagnóstico</a>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Fale conosco</span>
+      <h2>Solicite seu orçamento</h2>
+      <p>Responderemos rápido pelo canal da sua preferência.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="ci"><div class="ico"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><h4>Endereço</h4><p>Rua Aimorés, 302A, Vila Alzira, Santo André/SP</p></div></div>
+        <div class="ci"><div class="ico"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><h4>E-mail</h4><p>comercial@engenhariaimpar.com.br</p></div></div>
+        <div class="ci"><div class="ico"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.6.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.6-.8-2.6-1.4-3.7-3.2-.3-.5.3-.5.8-1.5 0-.2 0-.4 0-.5s-.6-1.5-.9-2c-.2-.5-.4-.4-.6-.5H8"/></svg></div><div><h4>WhatsApp</h4><p>(11) 98542-5056 · (11) 99857-3150</p></div></div>
+        <div class="ci"><div class="ico"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h4>Horário</h4><p>Seg a sex 07h-17h · Sáb e dom 07h-12h</p></div></div>
+        <div class="map-embed">📍 Mapa do Google incorporado aqui (Vila Alzira, Santo André)</div>
+      </div>
+      <form class="lead-form" onsubmit="return false">
+        <div class="field"><label>Nome</label><input type="text" placeholder="Seu nome"></div>
+        <div class="field"><label>E-mail</label><input type="email" placeholder="seu@email.com"></div>
+        <div class="field"><label>Telefone / WhatsApp</label><input type="tel" placeholder="(11) 90000-0000"></div>
+        <div class="field"><label>Como podemos ajudar?</label><textarea rows="4" placeholder="Conte rapidamente sua necessidade"></textarea></div>
+        <button class="btn btn-primary" type="submit">Enviar solicitação</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="flogo">Í<b>MPAR</b></div>
+        <p class="fdesc">Consultoria em engenharia e segurança do trabalho. Soluções práticas e personalizadas para manter sua empresa segura e em conformidade.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg class="svg-ico" viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1112 20z"/></svg></a>
+          <a href="#" aria-label="E-mail"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Serviços</h4><ul><li><a href="#servicos">Consultoria em Engenharia</a></li><li><a href="#servicos">Laudos e Inspeções</a></li><li><a href="treinamentos.html">Treinamentos em NRs</a></li><li><a href="#">Cursos EAD</a></li></ul></div>
+      <div><h4>Institucional</h4><ul><li><a href="#empresa">A Empresa</a></li><li><a href="#empresa">Missão e Valores</a></li><li><a href="#contato">Contato</a></li><li><a href="#">Política de Privacidade</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li>Rua Aimorés, 302A, Vila Alzira</li><li>Santo André/SP</li><li>comercial@engenhariaimpar.com.br</li><li>(11) 4451-5150</li></ul></div>
+    </div>
+    <div class="footer-bottom">© 2026 Consultoria Ímpar: Engenharia e Segurança do Trabalho. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<a href="#" class="wa-float" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1112 20z"/><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.6.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-1.6-.8-2.6-1.4-3.7-3.2-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.2-.6-1.5-.9-2-.2-.5-.4-.4-.6-.5H8c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 5 4.3 1.8.8 2.5.9 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+  const t=document.getElementById('mtoggle'),n=document.getElementById('nav');
+  t&&t.addEventListener('click',()=>n.classList.toggle('open'));
+  document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));
+  // count-up dos números
+  function animate(el){
+    const to=+el.dataset.to, pre=el.dataset.prefix||'', suf=el.dataset.suffix||'';
+    const dur=1300, t0=performance.now();
+    function step(now){
+      const p=Math.min((now-t0)/dur,1), val=Math.round((1-Math.pow(1-p,3))*to);
+      el.textContent=pre+val+suf;
+      if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){animate(e.target);io.unobserve(e.target);}});},{threshold:.5});
+  document.querySelectorAll('.count').forEach(c=>io.observe(c));
+</script>
+</body>
+</html>
