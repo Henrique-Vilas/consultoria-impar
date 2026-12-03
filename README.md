@@ -1,5 +1,7 @@
 # Consultoria Ímpar · Site institucional
 
+🔗 **Ver online:** [consultoria-impar.vercel.app](https://consultoria-impar.vercel.app)
+
 Site one-page da **Consultoria Ímpar**, empresa de engenharia e segurança do trabalho em Santo André/SP. A página foi pensada para gerar pedidos de orçamento: apresenta os serviços (laudos técnicos, inspeção de máquinas NR-12, PGR, PCMSO, perícia trabalhista e treinamentos em NRs), mostra como funciona o atendimento e termina com o formulário de contato.
 
 ## Seções
